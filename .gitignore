@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+backend/venv/
+backend/.env
+backend/rehab.db
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+
+# Logs
+*.log
+backend/*.log
+backend/*.txt
+!backend/requirements.txt
+frontend/build_log.txt
+
+# Local IDE
+.vscode/
+.idea/
